@@ -810,14 +810,18 @@ tr:nth-child(even) {
   font-size: 1.4rem;
   word-spacing: 0.4rem;
 }
-/* Side-by-side images in one figure; flex values = width/height so heights match */
+/* Side-by-side images in one figure. Each img gets style="flex: <width/height>"
+   so both render at the same height with no cropping; the row is capped in
+   width so the pair stays compact on a laptop. */
 .fig-row {
   display: flex;
   gap: 1rem;
-  align-items: flex-start;
+  max-width: 60rem;
+  margin: 0 auto;
   padding-bottom: 1rem;
+  align-items: flex-start;
 }
-.fig-row img {
+.fig .fig-row img {
   min-width: 0;
   width: 100%;
   height: auto;
