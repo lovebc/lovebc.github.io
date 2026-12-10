@@ -803,3 +803,39 @@ table {
 tr:nth-child(even) {
   background-color: #ededed
 }
+
+/* Blog: hashtag line */
+.post-tags {
+  color: #777;
+  font-size: 1.4rem;
+  word-spacing: 0.4rem;
+}
+/* Side-by-side images in one figure; flex values = width/height so heights match */
+.fig-row {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding-bottom: 1rem;
+}
+.fig-row img {
+  min-width: 0;
+  width: 100%;
+  height: auto;
+  padding-bottom: 0;
+}
+@media (max-width: 550px) {
+  .fig-row { flex-direction: column; }
+}
+/* Thin border so light-background screenshots don't bleed into the page */
+.fig-screenshot {
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding-bottom: 0 !important;
+  margin-bottom: 1rem;
+}
+/* Wide diagrams: use the full text column so small labels stay legible */
+.fig-wide {
+  max-width: 100%;
+  padding-left: 0;
+  padding-right: 0;
+}
