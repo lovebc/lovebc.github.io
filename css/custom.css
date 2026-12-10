@@ -843,3 +843,12 @@ tr:nth-child(even) {
   padding-left: 0;
   padding-right: 0;
 }
+/* Share links under blog posts: same look as header icons, a bit smaller */
+.share-links a {
+  margin-right: 1.2rem;
+  font-size: 2.6rem;
+  text-decoration: none;
+}
+.share-links a:hover {
+  color: #555;
+}

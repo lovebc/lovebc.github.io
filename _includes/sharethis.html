@@ -1,17 +1,14 @@
-<script type="text/javascript">
-var addthis_share = addthis_share || {}
-addthis_share = {
-	passthrough : {
-		twitter: {
-			via: "{{ site.twitter }}",
-      text: "{{ page.title }}"
-		}
-	}
-}
-</script>
-
-<!-- Go to www.addthis.com/dashboard to customize your tools -->
-<script type="text/javascript" src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-57583be831b33fd8"></script>
-
-<!-- Go to www.addthis.com/dashboard to customize your tools -->
-<div class="addthis_sharing_toolbox"></div>
+{% comment %}
+  Static share links: no third-party scripts. (Replaces the AddThis widget,
+  which was shut down in 2023.) Icons come from Font Awesome, already loaded
+  in base.html.
+{% endcomment %}
+{% assign share_url = site.url | replace: 'http://', 'https://' | append: page.url %}
+{% assign share_url_enc = share_url | uri_escape | replace: '&', '%26' | replace: '#', '%23' | replace: ':', '%3A' | replace: '/', '%2F' %}
+{% assign share_title_enc = page.title | uri_escape | replace: '&', '%26' | replace: '#', '%23' | replace: '?', '%3F' %}
+<p class="social share-links">
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ share_url_enc }}" target="_blank" rel="noopener" aria-label="Share on LinkedIn" title="Share on LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
+  <a href="https://x.com/intent/post?url={{ share_url_enc }}&amp;text={{ share_title_enc }}&amp;via={{ site.twitter }}" target="_blank" rel="noopener" aria-label="Share on X" title="Share on X"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+  <a href="https://bsky.app/intent/compose?text={{ share_title_enc }}%20{{ share_url_enc }}" target="_blank" rel="noopener" aria-label="Share on Bluesky" title="Share on Bluesky"><i class="fa-brands fa-bluesky" aria-hidden="true"></i></a>
+  <a href="mailto:?subject={{ share_title_enc }}&amp;body={{ share_url_enc }}" aria-label="Share by email" title="Share by email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+</p>
