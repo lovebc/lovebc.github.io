@@ -21,8 +21,9 @@ disqus: bradlove-1
 
 twitter: ProfData
 
-# Enter your Google Analytics web tracking code (e.g. UA-2110908-2) to activate tracking
-google_analytics: UA-78483005-1
+# GoatCounter site code for visitor counts: the "xxx" in https://xxx.goatcounter.com
+# Leave empty to turn visitor tracking off.
+goatcounter_code: bradlove
 
 # Your website URL (e.g. http://barryclark.github.io or http://www.barryclark.co)
 # Used for Sitemap.xml and your RSS feed
