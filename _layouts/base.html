@@ -63,24 +63,25 @@ heavily edited by Bradley C. Love (bradlove.org) in 2026.
 
     <!-- Facebook/Twitter
   –––––––––––––––––––––––––––––––––––––––––––––––––– -->
+  {% assign abs_url = site.url | replace: 'http://', 'https://' %}
 
 
   {% if page.url == '/lab' %}
-     <meta property="og:image" content="{{site.url}}/images/mack_etal_2013.png" />
+     <meta property="og:image" content="{{ abs_url }}/images/mack_etal_2013.png" />
      <meta property="og:type" content="website" />
 
   {% elsif page.image %}
-      <meta property="og:image" content="{{site.url}}{{ page.image }}" />
-      <meta property="og:type" content="blog" />
+      <meta property="og:image" content="{{ abs_url }}{{ page.image }}" />
+      <meta property="og:type" content="article" />
       <meta property="article:author" content="{{site.name}}">
       <meta property="article:section" content="blog">
       <meta name="twitter:card" content="summary_large_image">
-      <meta name="twitter:image" content="{{site.url}}{{ page.image }}">"
+      <meta name="twitter:image" content="{{ abs_url }}{{ page.image }}">
 
 
   {% else %}
 
-      <meta property="og:image" content="{{site.url}}/images/banner.png" />
+      <meta property="og:image" content="{{ abs_url }}/images/banner.png" />
       <meta property="og:type" content="website" />
 
   {% endif %}
@@ -89,21 +90,18 @@ heavily edited by Bradley C. Love (bradlove.org) in 2026.
 
   <meta property="og:locale" content="en">
   <meta property="og:site_name" content="{{site.name}}">
-  <meta property="og:url" content="{{site.url}}{{ page.url }}">
+  <meta property="og:url" content="{{ abs_url }}{{ page.url }}">
 
-  <meta name="twitter:domain" content="{{site.url}}">
-  <meta name="twitter:url" content="{site.url}}{{ page.url }}">
-  <meta name="twitter:site" content="{{site.url}}">
-  <link rel="canonical" href="{{ page.url }}">
+  <meta name="twitter:domain" content="{{ abs_url | remove: 'https://' }}">
+  <meta name="twitter:url" content="{{ abs_url }}{{ page.url }}">
+  <link rel="canonical" href="{{ abs_url }}{{ page.url }}">
 
   {% if page.path == 'index.html' %}
     <meta name="twitter:description" content="{{ site.description }}">
     <meta property="og:description" content="{{ site.description }}">
-    <meta property="og:title" content="{{ site.name }}">
   {% else %}
     <meta name="twitter:description" content="{{ page.content | truncatewords:70 | strip_html}}">
     <meta property="og:description" content="{{ page.content | truncatewords:70 | strip_html}}">
-    <meta property="og:title" content="{{ page.title }} — {{ site.name }}">
   {% endif %}
 
 
