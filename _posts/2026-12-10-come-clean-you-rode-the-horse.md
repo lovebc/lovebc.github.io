@@ -12,12 +12,12 @@ It's 1875 and you're in the old west. Imagine traveling the one hundred miles fr
 
 Recently, I have experienced how rapidly computational science is changing. Previously, I organized the BrainGPT project with many volunteers from around the world, and after several months of hard work, we showed [LLMs can predict neuroscience results better than neuroscientists](https://www.nature.com/articles/s41562-024-02046-9). The project was led by [Xiaoliang Luo](https://don-tpanic.github.io/website/), who is now working in AI Safety.
 
-In late October, a few days before a trip to China, I decided to try out whether LLMs can forecast which studies would replicate (i.e., which ones you should trust), using the [SCORE dataset](https://www.cos.io/score) as a testbed. What took months before took days, plus a week of follow-up to complete the project. I had been using LLMs for a while, including for coding assistance, but my mind was blown away in late October when I ran Claude Code locally on my Nvidia DGX Spark, giving it full access to my GitHub repo and making calls to Google Cloud for larger jobs. It was like I unleashed Claude in its native environment. It was a total change, using the same technology appropriately for my task. A one-person team with Claude Code, a single Nvidia box (see figure), and support from Google for Startups accomplished quickly what, until recently, would have taken 20 people about 7 months to complete.
+In late October, a few days before a trip to China, I decided to try out whether LLMs can forecast which studies would replicate (i.e., which ones you should trust), using the [SCORE dataset](https://www.cos.io/score) as a testbed. What took months before took days, plus a week of follow-up to complete the project. I had been using LLMs for a while, including for coding assistance, but my mind was blown away in late October when I ran Claude Code locally on my Nvidia DGX Spark, giving it full access to my GitHub repo and making calls to Google Cloud for larger jobs. It was like Claude was unshackled, free in its native environment. Using this tool appropriately was a game changer. A one-person team with Claude Code, a single Nvidia box (see figure), and support from Google for Startups accomplished quickly what, until recently, would have taken 20 people about 7 months to complete.
 
 <figure class="fig">
 <div class="fig-row">
 <img src="{{ site.baseurl }}/images/blog/claude-betty-shannon.jpg" alt="Black-and-white photo of Claude and Betty Shannon" title="Figure 1" style="flex: 1.498">
-<img src="{{ site.baseurl }}/images/blog/betty-dgx-spark.jpg" alt="The NVIDIA DGX Spark computer named Betty, on a wire shelf" title="Figure 1" style="flex: 0.75">
+<img src="{{ site.baseurl }}/images/blog/betty-dgx-spark.jpg" alt="The Nvidia DGX Spark computer named Betty, on a wire shelf" title="Figure 1" style="flex: 0.75">
 </div>
 <figcaption>
   <div class="inner-caption centered">
