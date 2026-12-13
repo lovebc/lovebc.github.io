@@ -97,7 +97,7 @@ Papers on Blacklight's list got a median replication probability of 64%, compare
 | Social sciences | 22 (7%) | 65.1% | 60.7% | +4.4 | 75% | 70% | 
 
 
-Health and life sciences stand out for the gap between flagged and control papers. Surprisingly, the gap in Social Sciences goes opposite the predicted direction, albeit with a small and noisy sample. I am not sure how Blacklight sampled these fields, but it's clear problems exist well outside the Social sciences.
+Health and life sciences stand out for the gap between flagged and control papers. Surprisingly, the gap in Social Sciences goes opposite the predicted direction, albeit with a small and noisy sample. I am not sure how Blacklight sampled these fields, but it's clear problems exist well beyond the Social sciences.
 
 
 ## What it means
