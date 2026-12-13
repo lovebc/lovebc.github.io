@@ -56,7 +56,7 @@ I recently built [EmpiriQal](https://empiriqal.ai/), which gives the probability
 </figcaption>
 </figure>
 
-EmpiriQal was not designed to catch fraud. It never sees the raw data, so it can't spot a seed-42 stream. It reads the abstract, the claim and the statistic reported for it, nothing more. So can it pick up the signal by other means? That is an open question, and an interesting one. Do people who fake data also do work that appears less trustworthy? That would fit if they chase shaky hypotheses, the kind that might need faked data to succeed.
+EmpiriQal was not designed to catch fraud. It never sees the raw data, so it can't spot a seed-42 sequence. It reads the abstract, the claim and the statistic reported for it, nothing more. So can it pick up the signal by other means? That is an open question, and an interesting one. Do people who fake data also do work that appears less trustworthy? That would fit if they chase shaky hypotheses, the kind that might need faked data to succeed.
 
 ## The study
 
